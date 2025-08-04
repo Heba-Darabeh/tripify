@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Explore the Pyramids of Giza",
+    "location": "Cairo, Egypt",
+    "price": 120,
+    "image": "/assets/pyramids.jpg",
+    "duration": "1 Day"
+  },
+  {
+    "id": 2,
+    "title": "Dead Sea Relaxation Retreat",
+    "location": "Amman, Jordan",
+    "price": 200,
+    "image": "/images/deadsea.jpg",
+    "duration": "2 Days"
+  },
+  {
+    "id": 3,
+    "title": "Petra Ancient City Tour",
+    "location": "Petra, Jordan",
+    "price": 250,
+    "image": "/images/petra.jpg",
+    "duration": "1 Day"
+  },
+  {
+    "id": 4,
+    "title": "Beach Escape in Sharm El-Sheikh",
+    "location": "Sharm El-Sheikh, Egypt",
+    "price": 300,
+    "image": "/images/sharm.jpg",
+    "duration": "3 Days"
+  },
+  {
+    "id": 5,
+    "title": "Historical Tour of Jerusalem",
+    "location": "Jerusalem, Palestine",
+    "price": 180,
+    "image": "/images/jerusalem.jpg",
+    "duration": "1 Day"
+  },
+  {
+    "id": 6,
+    "title": "Cultural Experience in Istanbul",
+    "location": "Istanbul, Turkey",
+    "price": 350,
+    "image": "/images/istanbul.jpg",
+    "duration": "4 Days"
+  }
+]
